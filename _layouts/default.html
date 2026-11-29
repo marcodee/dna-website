@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title %}<title>{{ page.title }} | {{ site.title }}</title>{% else %}<title>{{ site.title }} | Marc Dorey</title>{% endif %}
+  <meta name="description" content="{% if page.summary %}{{ page.summary }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:description" content="{% if page.summary %}{{ page.summary }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:image" content="{{ site.url }}/images/linkedin-preview.png">
+  <meta property="og:type" content="{% if page.summary %}article{% else %}website{% endif %}">
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,750;1,400&family=Special+Elite&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Dorey & Associates home"><img src="{{ '/images/mda-logo-horizontal.png' | relative_url }}" alt="Dorey & Associates" width="210" height="28"></a>
+    <nav aria-label="Main">
+      <a href="{{ '/#services' | relative_url }}">Services</a>
+      <a href="{{ '/#work' | relative_url }}">Work</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  <footer class="foot">
+    <p>&copy; {{ site.time | date: "%Y" }} Dorey &amp; Associates</p>
+    <p>ABN 83 004 181 838</p>
+    <p>Made in Melbourne</p>
+  </footer>
+</body>
+</html>

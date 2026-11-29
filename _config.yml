@@ -1,0 +1,28 @@
+title: Dorey & Associates
+description: Digital strategy, websites, content and UX for government, education, not-for-profits and small businesses. Marc Dorey, Melbourne.
+url: https://dorey.com.au
+baseurl: ""
+author: Marc Dorey
+lang: en-AU
+
+markdown: kramdown
+
+collections:
+  work:
+    output: true
+    permalink: /work/:name/
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+defaults:
+  - scope: { path: "", type: work }
+    values: { layout: case-study }
+  - scope: { path: "", type: notes }
+    values: { layout: note }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
