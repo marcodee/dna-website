@@ -68,7 +68,7 @@ layout: default
         <a href="{{ item.url | relative_url }}">
           <span class="work-title">{{ item.title }}</span>
           <span class="work-summary">{{ item.summary }}</span>
-          <span class="work-meta">{{ item.organisation }}, {{ item.years }}</span>
+          <span class="work-meta">{{ item.organisation }}{% if item.years %}, {{ item.years }}{% endif %}</span>
         </a>
       </li>
       {% endfor %}
